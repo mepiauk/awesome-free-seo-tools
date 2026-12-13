@@ -29,6 +29,7 @@ The free tools search engines give you directly — start here before anything e
 - [Robots.txt Analyzer](https://www.freeseotools.io/tools/robots-txt-analyzer) — Parse and validate any robots.txt, spot crawl-blocking mistakes.
 - [Canonical Tag Checker](https://www.freeseotools.io/tools/canonical-tag-checker) — Verify canonicals resolve correctly and consistently.
 - [Redirect Checker](https://www.freeseotools.io/tools/redirect-checker) — Follow a URL's full redirect chain with status codes.
+- [Redirect Desk](https://kit.chcbz.net/redirect-desk/check.html) — Check a Shopify redirect CSV for loops and conflicting targets before import, then download the findings locally.
 - [HTTP Header Checker](https://www.freeseotools.io/tools/http-header-checker) — Inspect response headers, caching, and security headers.
 - [SSL Checker](https://www.freeseotools.io/tools/ssl-checker) — Certificate validity and chain details.
 - [XML Sitemap Generator](https://www.freeseotools.io/tools/xml-sitemap-generator) — Generate a clean sitemap without a crawler subscription.
